@@ -19,11 +19,17 @@ ES Modules で書かれています。CommonJS からも `require()` で読み�
 
 ## 💾 Installation
 
-npm にはまだ公開していません。GitHub から直接インストールします。
+npm にはまだ公開していません。GitHub から直接インストールします。npm 12 以降は GitHub からの取得を既定で拒否するため、先に、使う側のプロジェクトの `.npmrc` で許可してください。
+
+```ini
+allow-git=root
+```
 
 ```bash
 npm install github:boatracevibeproject/scraper-ts
 ```
+
+`root` は、プロジェクトの `package.json` に直接書いたものだけを許可する設定です。
 
 ## ⚡ Usage
 
@@ -233,7 +239,7 @@ npm run typecheck
 npm run lint       # 直すときは npm run lint:fix
 ```
 
-`test/fixtures` は公式サイトから取得したページ、`test/expected` はそれを PHP 版（13）に解析させた結果です。`main` への変更はプルリクエストで行い、CI が通ったものだけをマージできます。
+`test/fixtures` は公式サイトから取得したページ、`test/expected` はそれを PHP 版（13）に解析させた結果です。`main` への変更は署名付きのコミットでプルリクエストにし、CI が通ったものだけをマージできます。
 
 ## ⚠️ Notes
 
