@@ -1,0 +1,29 @@
+name: keepalive
+
+# GitHub disables the scheduled workflows of a repository without activity for 60 days.
+
+on:
+  schedule:
+    - cron: "0 0 1 * *"
+  workflow_dispatch:
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    name: Keepalive
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Re-enable workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for workflow in audit keepalive lint smoke test; do
+            gh workflow enable "$workflow.yml" --repo "$GITHUB_REPOSITORY"
+          done

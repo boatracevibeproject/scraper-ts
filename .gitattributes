@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Pages exactly as boatrace.jp served them.
+test/fixtures/*.html -text

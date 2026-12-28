@@ -1,0 +1,51 @@
+{
+  "name": "@boatracevibeproject/scraper",
+  "version": "0.1.0",
+  "description": "Boatrace Vibe Project Scraper for TypeScript",
+  "keywords": [
+    "boatrace",
+    "library",
+    "scraper"
+  ],
+  "homepage": "https://github.com/boatracevibeproject/scraper-ts#readme",
+  "bugs": "https://github.com/boatracevibeproject/scraper-ts/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boatracevibeproject/scraper-ts.git"
+  },
+  "license": "MIT",
+  "author": "shimomo",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc",
+    "lint": "biome ci .",
+    "lint:fix": "biome check --write .",
+    "test": "vitest run --project unit",
+    "test:smoke": "vitest run --project smoke",
+    "check:package": "publint --strict"
+  },
+  "dependencies": {
+    "parse5": "^8.1.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^22.20.8",
+    "publint": "^0.3.25",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

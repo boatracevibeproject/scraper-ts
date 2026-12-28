@@ -1,0 +1,155 @@
+{
+    "date": "2026-05-31",
+    "stadium_number": 6,
+    "race_number": 12,
+    "wind_speed_source": "3m",
+    "wind_speed": 3,
+    "wind_direction_number_source": "西",
+    "wind_direction_number": 13,
+    "wave_height_source": "2cm",
+    "wave_height": 2,
+    "weather_number_source": "晴",
+    "weather_number": 1,
+    "air_temperature_source": "22.0℃",
+    "air_temperature": 22,
+    "water_temperature_source": "23.0℃",
+    "water_temperature": 23,
+    "technique_number_source": "逃げ",
+    "technique_number": 1,
+    "remarks": null,
+    "racers": {
+        "1": {
+            "entry_number": 1,
+            "course_number": 1,
+            "start_timing_source": ".04",
+            "start_timing": 0.04,
+            "place_number_source": "1",
+            "place_number": 1,
+            "number_source": "4686",
+            "number": 4686,
+            "name": "丸野 一樹"
+        },
+        "2": {
+            "entry_number": 2,
+            "course_number": 2,
+            "start_timing_source": ".08",
+            "start_timing": 0.08,
+            "place_number_source": "6",
+            "place_number": 6,
+            "number_source": "5121",
+            "number": 5121,
+            "name": "定松 勇樹"
+        },
+        "3": {
+            "entry_number": 3,
+            "course_number": 4,
+            "start_timing_source": ".09",
+            "start_timing": 0.09,
+            "place_number_source": "4",
+            "place_number": 4,
+            "number_source": "4503",
+            "number": 4503,
+            "name": "上野 真之介"
+        },
+        "4": {
+            "entry_number": 4,
+            "course_number": 3,
+            "start_timing_source": ".09",
+            "start_timing": 0.09,
+            "place_number_source": "3",
+            "place_number": 3,
+            "number_source": "4500",
+            "number": 4500,
+            "name": "山田 康二"
+        },
+        "5": {
+            "entry_number": 5,
+            "course_number": 5,
+            "start_timing_source": ".11",
+            "start_timing": 0.11,
+            "place_number_source": "2",
+            "place_number": 2,
+            "number_source": "4344",
+            "number": 4344,
+            "name": "新田 雄史"
+        },
+        "6": {
+            "entry_number": 6,
+            "course_number": 6,
+            "start_timing_source": ".18",
+            "start_timing": 0.18,
+            "place_number_source": "5",
+            "place_number": 5,
+            "number_source": "4573",
+            "number": 4573,
+            "name": "佐藤 翼"
+        }
+    },
+    "payouts": {
+        "trifecta": [
+            {
+                "combination": "1-5-4",
+                "amount": null,
+                "label": null
+            }
+        ],
+        "trio": [
+            {
+                "combination": "1=4=5",
+                "amount": 1550,
+                "label": null
+            }
+        ],
+        "exacta": [
+            {
+                "combination": "1-5",
+                "amount": 950,
+                "label": null
+            }
+        ],
+        "quinella": [
+            {
+                "combination": "1=5",
+                "amount": 840,
+                "label": null
+            }
+        ],
+        "quinella_place": [
+            {
+                "combination": "1=5",
+                "amount": 320,
+                "label": null
+            },
+            {
+                "combination": "1=4",
+                "amount": 240,
+                "label": null
+            },
+            {
+                "combination": "4=5",
+                "amount": 790,
+                "label": null
+            }
+        ],
+        "win": [
+            {
+                "combination": "1",
+                "amount": 120,
+                "label": null
+            }
+        ],
+        "place": [
+            {
+                "combination": "1",
+                "amount": 110,
+                "label": null
+            },
+            {
+                "combination": "5",
+                "amount": 360,
+                "label": null
+            }
+        ]
+    },
+    "refunds": []
+}
