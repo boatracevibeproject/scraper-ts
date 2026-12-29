@@ -1,7 +1,7 @@
 {
   "name": "@boatracevibeproject/scraper",
   "version": "0.1.0",
-  "description": "Boatrace Vibe Project Scraper for TypeScript",
+  "description": "BVP Scraper for TypeScript：公式サイトから出走表・直前情報・オッズ・結果を取得する TypeScript ライブラリ | Scrapes programs, previews, odds and results from boatrace.jp",
   "keywords": [
     "boatrace",
     "library",
