@@ -250,4 +250,4 @@ npm run lint       # 直すときは npm run lint:fix
 
 ## 📄 License
 
-BVP Scraper for TypeScript は [MIT license](LICENSE) の元で公開されています。
+BVP Scraper for TypeScript は [MIT license](LICENSE) の下で公開されています。
