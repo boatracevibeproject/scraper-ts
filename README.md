@@ -1,9 +1,11 @@
-# Scraper for TypeScript
+# BVP Scraper for TypeScript
 
 [![test](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/test.yml/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/test.yml)
 [![lint](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/lint.yml/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/lint.yml)
 [![audit](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/audit.yml/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/audit.yml)
 [![smoke](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/smoke.yml/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/smoke.yml)
+[![keepalive](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/keepalive.yml/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/keepalive.yml)
+[![dependabot-updates](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/boatracevibeproject/scraper-ts/actions/workflows/dependabot/dependabot-updates)
 
 ボートレースの公式サイトから出走表、直前情報、オッズ、結果をスクレイピングするための TypeScript ライブラリです。PHP 版の [bvp/scraper](https://github.com/boatracevibeproject/scraper) 13 を移植したもので、**同じページからは同じキー・同じ値を返し**、保存したページもそのまま共有できます。
 
@@ -248,4 +250,4 @@ npm run lint       # 直すときは npm run lint:fix
 
 ## 📄 License
 
-[MIT license](LICENSE) の元で公開しています。
+BVP Scraper for TypeScript は [MIT license](LICENSE) の元で公開されています。

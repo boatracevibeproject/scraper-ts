@@ -1,4 +1,4 @@
-name: smoke
+name: Smoke
 
 # The other tests read saved pages, so nothing else notices when boatrace.jp
 # changes. This is kept off push and pull_request, so that a redesign, or the
